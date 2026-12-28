@@ -5,7 +5,7 @@ Jeu 3D d'entraînement à la conduite sur la branche Robinson du RER B, de Bourg
 ![Conduite de nuit à Sceaux](captures/nuit-paysage.jpg)
 
 ## Jouer
-Télécharger [`jeu.html`](jeu.html) et l'ouvrir dans un navigateur récent.
+**[Jouer en ligne](https://youcefknl.github.io/manip-b/)**, sur téléphone ou ordinateur. Sans connexion : télécharger [`jeu.html`](jeu.html) et l'ouvrir dans un navigateur récent.
 
 | Action | Écran tactile | Clavier |
 |---|---|---|
