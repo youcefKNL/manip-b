@@ -1,0 +1,6 @@
+node_modules/
+donnees-brutes/
+PROMPT.md
+*.pdf
+cle.js
+.env*

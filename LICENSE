@@ -1,0 +1,54 @@
+LICENCE PROPRIÉTAIRE - TOUS DROITS RÉSERVÉS
+Copyright (c) 2026 youcefKNL (https://github.com/youcefKNL)
+
+1. CE QUI EST PROTÉGÉ
+Cette licence couvre tout ce que l'auteur a créé dans ce dépôt : code source,
+règles de jeu, interface, textes, sons synthétisés, modèles et matières
+dessinés, captures d'écran, et leur assemblage dans jeu.html (« l'Œuvre »).
+Elle ne couvre pas les éléments de tiers listés au point 5.
+
+2. CE QUI EST PERMIS
+Consulter l'Œuvre, et jouer à titre personnel et gratuit à la version mise à
+disposition par l'auteur. Rien d'autre n'est accordé.
+
+3. CE QUI EST INTERDIT SANS ACCORD ÉCRIT PRÉALABLE DE L'AUTEUR
+- reproduire ou copier l'Œuvre, en tout ou partie, sur quelque support que ce
+  soit, hors copie technique nécessaire pour y jouer ;
+- la modifier, l'adapter, la traduire ou en tirer une œuvre dérivée ;
+- la redistribuer, la publier, l'héberger ou la mettre en miroir ailleurs ;
+- la vendre, la louer, la sous-licencier ou en tirer un revenu, direct ou
+  indirect ;
+- l'utiliser dans une formation, un produit ou un service, payant ou non ;
+- l'utiliser pour entraîner ou évaluer un modèle d'intelligence artificielle ;
+- retirer ou masquer le nom de l'auteur ou la présente licence.
+
+4. LIMITES
+Cette licence ne retire aucun droit que la loi accorde malgré toute clause
+contraire, notamment les exceptions de l'article L.122-5 et les droits de
+l'utilisateur d'un logiciel de l'article L.122-6-1 du Code de la propriété
+intellectuelle, ni les droits que les conditions de GitHub donnent à ses
+utilisateurs (voir un dépôt public et le dupliquer au sein de GitHub).
+
+5. ÉLÉMENTS DE TIERS, SOUS LEUR PROPRE LICENCE
+- OpenStreetMap : les données géographiques de src/monde.json, y compris leur
+  copie dans jeu.html, proviennent en partie d'OpenStreetMap, (c) contributeurs
+  OpenStreetMap. Cette base reste disponible sous licence ODbL 1.0, que rien
+  ici ne restreint : https://opendatacommons.org/licenses/odbl/1-0/
+- IGN (BD TOPO, BD ORTHO, LiDAR HD) : Licence Ouverte Etalab 2.0 :
+  https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+- Three.js : licence MIT, texte complet dans LICENCES-TIERCES.txt.
+
+6. ABSENCE DE GARANTIE
+L'Œuvre est fournie en l'état, sans garantie. C'est un jeu non officiel, sans
+valeur réglementaire : il ne remplace ni une formation, ni une consigne, ni un
+document de ligne. Dans les limites de la loi, l'auteur ne répond pas des
+dommages liés à son usage.
+
+7. MARQUES
+RER, RATP, SNCF et Île-de-France Mobilités appartiennent à leurs titulaires.
+Ce projet n'est ni affilié à ces organismes, ni approuvé par eux.
+
+8. FIN ET DROIT APPLICABLE
+Tout manquement met fin aussitôt aux permissions du point 2. Droit français.
+
+Demande d'autorisation : ouvrir un ticket sur le dépôt GitHub du projet.
