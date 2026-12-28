@@ -1,6 +1,6 @@
-# Conduite RER B, branche Robinson
+# Manip B
 
-Jeu 3D d'entraînement à la conduite, de Bourg-la-Reine à Robinson, dans un décor construit à partir du vrai terrain. Il tient dans un seul fichier et marche sans connexion, sur ordinateur comme sur téléphone.
+Jeu 3D d'entraînement à la conduite sur la branche Robinson du RER B, de Bourg-la-Reine à Robinson, dans un décor construit à partir du vrai terrain. Il tient dans un seul fichier et marche sans connexion, sur ordinateur comme sur téléphone.
 
 ![Conduite de nuit à Sceaux](captures/nuit-paysage.jpg)
 
